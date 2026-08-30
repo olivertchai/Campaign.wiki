@@ -47,4 +47,18 @@ O projeto foi desenhado para ser escalável e de fácil implantação, utilizand
 **PHP**  
 **PostgreSQL**  
 **Tailwind**  
-**Docker & Docker Compose**  
+**Docker & Docker Compose**
+
+## Uso de Inteligência Artificial
+
+Claude (Anthropic) assistente de IA conversacional utilizado ao longo de todo o desenvolvimento do projeto como apoio técnico, revisão de código e documentação.
+
+### Geração e revisão de código
+Auxiliou na escrita de classes PHP seguindo o padrão do framework MVC do projeto, como o CampaignImage (service de upload), o LeadProfilesController e as validações customizadas em Validations.php. Em cada caso, o código gerado foi adaptado ao padrão já existente no projeto e não apenas copiado.
+
+### Debugging de erro de permissão:
+
+"mkdir(): Permission denied — File: /var/www/app/Services/CampaignImage.php"
+
+Resultado: identificação de que o diretório uploads pertencia ao usuário local e não ao www-data, resolvido com sudo chown -R www-data:www-data public/assets/uploads.
+
