@@ -5,7 +5,7 @@
 
 1. 📄 [Descrição](https://github.com/olivertchai/Campaign/wiki/1.-Descri%C3%A7%C3%A3o-do-projeto)
 
-2. 📈 [Diagrama de Atividades]()
+2. 📈 [Diagrama de Atividades](https://github.com/olivertchai/Campaign/wiki/2.-Diagrama-de-Atividades)
 
 3. ⛁ [Modelagem do Banco de Dados]()
 
