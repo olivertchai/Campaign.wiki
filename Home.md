@@ -7,7 +7,7 @@
 
 2. 📈 [Diagrama de Atividades](https://github.com/olivertchai/Campaign/wiki/2.-Diagrama-de-Atividades)
 
-3. ⛁ [Modelagem do Banco de Dados]()
+3. ⛁ [Modelagem do Banco de Dados](https://github.com/olivertchai/Campaign/wiki/3.-Modelagem-do-Banco-de-Dados)
 
 4. 🔐 [Autenticação e Área Restrita]()
 
