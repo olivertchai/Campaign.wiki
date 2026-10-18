@@ -9,7 +9,7 @@
 
 3. ⛁ [Modelagem do Banco de Dados](https://github.com/olivertchai/Campaign/wiki/3.-Modelagem-do-Banco-de-Dados)
 
-4. 🔐 [Autenticação e Área Restrita]()
+4. 🔐 [Autenticação e Área Restrita](https://github.com/olivertchai/Campaign/wiki/4.-Autentica%C3%A7%C3%A3o-e-%C3%81rea-Restrita)
 
 5. :1st_place_medal:  [CRUD]()
 
