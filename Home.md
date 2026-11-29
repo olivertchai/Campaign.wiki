@@ -13,7 +13,9 @@
 
 5. :1st_place_medal:  [CRUD](https://github.com/olivertchai/Campaign/wiki/5.-CRUD-Campanhas)
 
-6. [Imagem Nx1]()
+6. [Imagem Nx1](https://github.com/olivertchai/Campaign/wiki/6.-Imagens-Arquivos-(1xN))
 
-7. 🤝 [Mantenedores]()
+7. [NXN](https://github.com/olivertchai/Campaign/wiki/7.-NxN-%7C-Ajax)
+
+8. 🤝 [Mantenedores](https://github.com/olivertchai/Campaign/wiki/8.-Mantenedores)
 
